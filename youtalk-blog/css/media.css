@@ -1,0 +1,280 @@
+/* ===========================================
+   media.css — адаптивность
+   =========================================== */
+
+/* ===========================================
+   iPad Pro 12.9" — до 1024px
+   =========================================== */
+@media (max-width: 1024px) {
+
+  /* Шапка — навигация остаётся, чуть компактнее */
+  .header__inner {
+    padding: 0 24px;
+  }
+
+  .nav {
+    gap: 16px;
+    margin-left: 20px;
+  }
+
+  .nav__link {
+    font-size: 12px;
+  }
+
+  .btn--header {
+    width: auto;
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+
+  /* Контент */
+  .container {
+    padding: 0 24px;
+  }
+
+  /* Теги — перенос строк */
+  .tags {
+    flex-wrap: wrap;
+  }
+
+  /* Карточки: 2 + 3 + 3 */
+  .articles__featured {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .articles__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .post--big,
+  .post--small {
+    height: auto;
+  }
+
+  /* Футер — 4 колонки как на десктопе */
+  .footer__top {
+    grid-template-columns: auto auto 1fr auto;
+    gap: 24px;
+    padding: 0 24px 32px;
+  }
+
+  .footer__subscribe {
+    width: auto;
+  }
+
+  .footer__subscribe-title {
+    font-size: 14px;
+  }
+
+  .footer__bottom {
+    padding: 18px 24px;
+  }
+}
+
+/* ===========================================
+   iPad mini — до 768px
+   =========================================== */
+@media (max-width: 768px) {
+
+  /* Шапка — бургер */
+  .header__inner {
+    padding: 0 16px;
+    height: 60px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .btn--header {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .mobile-nav {
+    top: 60px;
+  }
+
+  /* Контент */
+  .container {
+    padding: 0 16px;
+  }
+
+  .page__title {
+    font-size: 32px;
+  }
+
+  /* Теги — перенос строк */
+  .tags {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+
+  .tag {
+    font-size: 13px;
+    height: 30px;
+  }
+
+  /* Большие посты — 1 колонка */
+  .articles__featured {
+    grid-template-columns: 1fr;
+  }
+
+  .post--big .post__cover {
+    height: 260px;
+  }
+
+  /* Маленькие посты — 2 колонки */
+  .articles__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Футер */
+  .footer__top {
+    grid-template-columns: auto auto;
+    gap: 24px;
+    padding: 0 16px 28px;
+  }
+
+  .footer__subscribe {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .footer__social {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .footer__bottom {
+    padding: 16px;
+  }
+}
+
+/* ===========================================
+   iPhone 11 Pro Max — до 414px
+   =========================================== */
+@media (max-width: 414px) {
+
+  /* Шапка */
+  .header__inner {
+    height: 56px;
+    padding: 0 16px;
+  }
+
+  .mobile-nav {
+    top: 56px;
+  }
+
+  /* Контент */
+  .page__title {
+    font-size: 28px;
+  }
+
+  /* Теги — горизонтальный скролл */
+  .tags {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  .tag {
+    font-size: 12px;
+    height: 28px;
+    padding: 4px 8px;
+    flex-shrink: 0;
+  }
+
+  /* Все карточки в 1 колонку */
+  .articles__featured {
+    grid-template-columns: 1fr;
+  }
+
+  .articles__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .post--big .post__cover {
+    height: 220px;
+  }
+
+  .post--small .post__cover {
+    height: 220px;
+  }
+
+  /* Футер */
+  .footer__top {
+    grid-template-columns: auto auto;
+    gap: 20px;
+    padding: 0 16px 24px;
+  }
+
+  .footer__subscribe {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .footer__social {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer__bottom {
+    padding: 14px 16px;
+    gap: 16px;
+  }
+}
+
+/* ===========================================
+   iPhone SE — до 375px
+   =========================================== */
+@media (max-width: 375px) {
+
+  /* Контент */
+  .page__title {
+    font-size: 24px;
+  }
+
+  /* Теги */
+  .tag {
+    font-size: 11px;
+    height: 26px;
+    padding: 4px 6px;
+    flex-shrink: 0;
+  }
+
+  /* Карточки */
+  .post__title {
+    font-size: 16px;
+  }
+
+  /* Футер — навигация в 1 колонку */
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 0 16px 20px;
+  }
+
+  .footer__nav-link {
+    font-size: 14px;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer__bottom p {
+    flex: none;
+  }
+}
